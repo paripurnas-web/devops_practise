@@ -1,1 +1,2 @@
-Github 1st class 
+Git is to track changes in your shell script
+It is distributed version control system
