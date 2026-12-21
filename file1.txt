@@ -1,1 +1,4 @@
 Welcome to Github 
+Today is Monday
+GitHub is cloud based platform
+It is used to store and manage files and the version history
